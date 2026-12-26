@@ -1,0 +1,1 @@
+import{r as e}from"./guests.ddgmcTvf.js";e().then(e=>{let t=document.querySelector(`[data-friendly]`);t&&(t.textContent=String(e.length))});
